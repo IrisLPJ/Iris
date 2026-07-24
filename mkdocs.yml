@@ -1,0 +1,18 @@
+site_name: 我的创客笔记
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.tabs
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - attr_list
+
+plugins:
+  - search
