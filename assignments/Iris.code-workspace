@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../Iris"
+		},
+		{
+			"path": "../../.github"
+		},
+		{
+			"path": "../../_site"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
